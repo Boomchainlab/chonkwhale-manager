@@ -93,7 +93,7 @@
     "lucide-react": "^0.544.0",
     "memoizee": "latest",
     "mysql2": "latest",
-    "next": "15.5.4",
+    "next": "15.5.29",
     "next-themes": "latest",
     "openid-client": "latest",
     "passport": "latest",
